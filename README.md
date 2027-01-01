@@ -2,7 +2,7 @@
 
 ![Screenshot of macOS on iPad](source/resources/screenshots/macOS_on_iPad.png)
 
-For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X) and iPad Air (A12). Requires [Waveshare RP2350-USB-A](https://www.amazon.com/waveshare-Development-Raspberry-Dual-Architecture-Microcontroller/dp/B0DXF4WPRV/), [short USB-C to USB-A data cable](https://www.amazon.com/dp/B0CP29QP99), [fast USB-C to USB-C data cable](https://www.amazon.com/ZeroneTeck-Data-Cable-20Gbps-Video/dp/B0C9MGJM78), and Mac with Apple silicon for tethered boot. [Join our Discord server for discussions](https://discord.gg/sSZjc9rWem).
+For the first time ever, run macOS Golden Gate 27 natively (bare metal) on iPad Pro (A12Z, A12X) and iPad Air 3 (A12). Requires [Waveshare RP2350-USB-A](https://www.amazon.com/waveshare-Development-Raspberry-Dual-Architecture-Microcontroller/dp/B0DXF4WPRV/), [short USB-C to USB-A data cable](https://www.amazon.com/dp/B0CP29QP99), [fast USB-C to USB-C data cable](https://www.amazon.com/ZeroneTeck-Data-Cable-20Gbps-Video/dp/B0C9MGJM78), and Mac with Apple silicon for tethered boot. [Join our Discord server for discussions](https://discord.gg/sSZjc9rWem).
 
 To get started, run:
 ```
@@ -20,7 +20,7 @@ If you run into issues or need help with setup, point a coding agent such as [An
 
 ### Which iPad model does this support?
 
-As of right now, this project supports running macOS Golden Gate 27.3.1 on iPad Pro (A12Z, A12X) and iPad Air (A12). With a frontier coding agent such as [Antigravity](https://antigravity.google) and some patience, this project can be ported to any other iPad with A12 and A13 chip. If you've successfully ported macOS to another iPad, please [open a pull request](https://github.com/nfzerox/macOSOniPad/pulls). Contributions are welcome!
+As of right now, this project supports running macOS Golden Gate 27.3.1 on iPad Pro (A12Z, A12X) and iPad Air 3 (A12). With a frontier coding agent such as [Antigravity](https://antigravity.google) and some patience, this project can be ported to any other iPad with A12 and A13 chip. If you've successfully ported macOS to another iPad, please [open a pull request](https://github.com/nfzerox/macOSOniPad/pulls). Contributions are welcome!
 
 ### How well do apps and peripherals work?
 
