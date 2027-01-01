@@ -20,7 +20,7 @@ If you run into issues or need help with setup, point a coding agent such as [An
 
 ### Which iPad model does this support?
 
-As of right now, this project supports running macOS Golden Gate 27.3.1 on iPad Pro (A12Z, A12X) and iPad Air 3 (A12). With a frontier coding agent such as [Antigravity](https://antigravity.google) and some patience, this project can be ported to any other iPad with A12 and A13 chip. If you've successfully ported macOS to another iPad, please [open a pull request](https://github.com/nfzerox/macOSOniPad/pulls). Contributions are welcome!
+As of right now, this project supports running macOS Golden Gate 27.3.1 on iPad Pro (A12Z, A12X) and iPad Air 3 (A12). With a frontier coding agent such as [Antigravity](https://antigravity.google) and some patience, this project can be ported to any other iPad with A12 and A13 chip. To run macOS on devices with A7 up to A11 chip, see [Refract](https://github.com/CelestialSayuki/refract) instead. If you've successfully ported macOS to another iPad, please [open a pull request](https://github.com/nfzerox/macOSOniPad/pulls). Contributions are welcome!
 
 ### How well do apps and peripherals work?
 
