@@ -60,7 +60,9 @@ bootstrap_venv() {
         dyldextractor-2.2.2-relative-base-lists.patch \
         dyldextractor-2.2.2-protocol-size.patch \
         dyldextractor-2.2.2-shared-method-types.patch \
-        dyldextractor-2.2.2-ipad-objc-opt-ro.patch; do
+        dyldextractor-2.2.2-ipad-objc-opt-ro.patch \
+        dyldextractor-2.2.2-a12-extra-sections.patch \
+        dyldextractor-2.2.2-py312-distutils.patch; do
         patch -d "$sp" -p1 -s < "$UNCACHE_DIR/patches/$p"
     done
 }

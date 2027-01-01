@@ -61,6 +61,7 @@ from patcher.trustcache import merge_trustcaches
 
 repo, scratch_dir, mac_fw, out = map(Path, sys.argv[1:5])
 board, bootargs, system_spec, ibss_fb, ibec_fb, g9g12_dir, filler_im4m, system_uuid = sys.argv[5:13]
+os.environ.setdefault("MACOSONIPAD_BOARD", board)
 
 spec = get_board(board)
 paths = resolve_paths(spec, scratch_dir)

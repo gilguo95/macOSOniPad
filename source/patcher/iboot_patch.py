@@ -215,6 +215,10 @@ def _find_cmd_func(buf: bytearray, base: int, cmd_name: bytes) -> int:
             break
         packed = struct.pack("<QQ", base + idx, base + idx)
         tbl = buf.find(packed, 0x100000)
+        if tbl == -1:
+            # A12 j217 22G100: command table can sit at 0xe7xxx (<0x100000). Only fall back
+            # to the whole image when the original search window finds nothing.
+            tbl = buf.find(packed)
         if tbl != -1 and tbl + 0x28 <= len(buf):
             fn_va = struct.unpack_from("<Q", buf, tbl + 0x20)[0]
             fn_off = fn_va - base
